@@ -1,0 +1,15 @@
+EQUIPO:ELMER EDUARDO RIVAS AVILES, ANTHONY ALEXANDER MONTEROSSA RIVERA
+
+USAMOS LA IA DE CHAT GPT PARA ESTO:
+YO Anthony
+1.estructura completa de proyecto
+2.configurar war para las paginas
+3.el uso de pool JSTL en java
+4.que hace el archivo pom.xml
+5.que hace target
+YO elmer
+6. que es web.xml y context.xml
+7. como usar la etiquetas de JSTL
+8. como hacer la conexión a los drives usan JSTL
+9. como montar un repositorio de GitHub
+10. uso choose when redirect otherwise

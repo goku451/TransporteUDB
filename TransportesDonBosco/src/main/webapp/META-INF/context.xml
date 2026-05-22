@@ -1,0 +1,21 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Configuración del contexto de Tomcat y creación de un recurso DataSource
+    para conectarse a una base de datos MySQL llamada "flotabdd".
+    Se define el nombre de acceso JDBC, autenticación administrada por Tomcat,
+    tipo de recurso, límites de conexiones, credenciales de MySQL,
+    driver JDBC y la URL de conexión con parámetros de configuración.
+-->
+<Context>
+    <Resource name="jdbc/flotadb"
+              auth="Container"
+              type="javax.sql.DataSource"
+              maxTotal="20"
+              maxIdle="10"
+              maxWaitMillis="-1"
+              username="root"
+              password=""
+              driverClassName="com.mysql.cj.jdbc.Driver"
+              url="jdbc:mysql://localhost:3306/flotabdd?useSSL=false&amp;serverTimezone=UTC"/>
+</Context>
